@@ -1094,3 +1094,10 @@ footer {
     align-items: flex-start;
   }
 }
+
+/* NEW */
+.case-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block; /* Agar seluruh area kartu bisa diklik */
+}

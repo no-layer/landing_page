@@ -1,0 +1,2471 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      CatatDigital — AI Automation Agency | Catat Otomatis, Bisnis Makin Lancar
+    </title>
+    <meta
+      name="description"
+      content="Sistem otomasi pencatatan keuangan berbasis AI untuk UMKM dan bisnis Indonesia. Dari foto nota langsung ke Google Sheets dalam hitungan detik."
+    />
+
+    <!-- STYLES -->
+    <link rel="stylesheet" href="assets/styles/reset.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/styles/catat-digital.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="cd-nav">
+      <div class="container">
+        <div class="d-flex align-items-center justify-content-between">
+          <div class="nav-brand">
+            <div class="nav-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"
+                  stroke="#fff"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                />
+                <rect
+                  x="9"
+                  y="3"
+                  width="6"
+                  height="4"
+                  rx="1"
+                  stroke="#fff"
+                  stroke-width="2.2"
+                />
+                <path
+                  d="M9 12h6M9 16h4"
+                  stroke="#fff"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <div>
+              <span class="nav-wordmark">Catat<span>Digital</span></span>
+              <span class="nav-agency-tag">AI Agency</span>
+            </div>
+          </div>
+
+          <div class="d-none d-md-flex align-items-center gap-1">
+            <a href="#ringkasan" class="nav-link-custom">Ringkasan</a>
+            <a href="#cakupan" class="nav-link-custom">Cakupan Kerja</a>
+            <a href="#investasi" class="nav-link-custom">Investasi</a>
+            <a href="#demo" class="nav-link-custom">Demo</a>
+          </div>
+
+          <a
+            href="https://catat-digital-977166633456.europe-west1.run.app/"
+            class="btn-em d-none d-md-inline-flex"
+            style="padding: 10px 22px; font-size: 0.83rem"
+          >
+            <svg
+              width="15"
+              height="15"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="2.5"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.347a1.125 1.125 0 010 1.972l-11.54 6.347c-.75.412-1.667-.13-1.667-.986V5.653z"
+              />
+            </svg>
+            Coba Demo Gratis
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <!-- LEFT -->
+          <div class="col-lg-6">
+            <div class="hero-eyebrow fu">AI Automation Agency · Indonesia</div>
+
+            <h1 class="hero-title fu d1">
+              Sistem Catat<br />
+              <span class="grad-em">Otomatis</span><br />
+              untuk Bisnis Kamu
+            </h1>
+
+            <p class="hero-sub fu d2">
+              Kami membangun sistem AI yang membaca nota, struk, dan catatan
+              keuangan kamu secara otomatis — lalu langsung masuk ke Google
+              Sheets atau Excel kantor dalam
+              <strong style="color: #fff">hitungan detik</strong>, tanpa admin
+              mengetik ulang satu pun.
+            </p>
+
+            <div class="hero-cta-group fu d3">
+              <a
+                href="https://catat-digital-977166633456.europe-west1.run.app/"
+                class="btn-em"
+              >
+                <svg
+                  width="18"
+                  height="18"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.347a1.125 1.125 0 010 1.972l-11.54 6.347c-.75.412-1.667-.13-1.667-.986V5.653z"
+                  />
+                </svg>
+                Coba Demo Produk
+              </a>
+              <a href="#investasi" class="btn-outline">
+                Lihat Paket Harga
+                <svg
+                  width="15"
+                  height="15"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  stroke-width="2.5"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M19 9l-7 7-7-7"
+                  />
+                </svg>
+              </a>
+            </div>
+
+            <!-- Trust micro-stats -->
+            <div class="d-flex flex-wrap gap-4 mt-4 fu d4">
+              <div>
+                <div
+                  style="
+                    font-family: var(--font-display);
+                    font-size: 1.5rem;
+                    font-weight: 800;
+                    color: #fff;
+                  "
+                >
+                  7 HK
+                </div>
+                <div style="font-size: 0.72rem; color: var(--text-muted)">
+                  Estimasi Setup
+                </div>
+              </div>
+              <div style="width: 1px; background: var(--border-subtle)"></div>
+              <div>
+                <div
+                  style="
+                    font-family: var(--font-display);
+                    font-size: 1.5rem;
+                    font-weight: 800;
+                    color: #fff;
+                  "
+                >
+                  98%
+                </div>
+                <div style="font-size: 0.72rem; color: var(--text-muted)">
+                  Akurasi Baca AI
+                </div>
+              </div>
+              <div style="width: 1px; background: var(--border-subtle)"></div>
+              <div>
+                <div
+                  style="
+                    font-family: var(--font-display);
+                    font-size: 1.5rem;
+                    font-weight: 800;
+                    color: var(--em-400);
+                  "
+                >
+                  &lt;5 dtk
+                </div>
+                <div style="font-size: 0.72rem; color: var(--text-muted)">
+                  Per Nota
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT — animated process card -->
+          <div class="col-lg-6 hero-visual fu d2">
+            <div class="glass process-card" style="overflow: hidden">
+              <div class="card-bar">
+                <span
+                  class="bar-dot"
+                  style="background: rgba(239, 68, 68, 0.65)"
+                ></span>
+                <span
+                  class="bar-dot"
+                  style="background: rgba(251, 191, 36, 0.65)"
+                ></span>
+                <span
+                  class="bar-dot"
+                  style="background: rgba(52, 211, 153, 0.65)"
+                ></span>
+                <span class="bar-title"
+                  >catatdigital · AI Processing Pipeline</span
+                >
+              </div>
+
+              <div class="process-step active">
+                <div class="step-icon em">📸</div>
+                <div>
+                  <div class="step-label">Penerimaan Data</div>
+                  <div class="step-sub">
+                    WhatsApp Bot / Google Drive / Email / Upload langsung
+                  </div>
+                </div>
+                <div class="step-status done">✓ Done</div>
+              </div>
+
+              <div class="process-step">
+                <div class="step-icon vi">🤖</div>
+                <div>
+                  <div class="step-label">
+                    AI Vision + OCR (Gemini 2.0 Flash)
+                  </div>
+                  <div class="step-sub">
+                    Membaca teks, angka, coretan di catatan keuangan
+                  </div>
+                </div>
+                <div class="step-status run">● Running</div>
+              </div>
+
+              <div class="process-step">
+                <div class="step-icon vi">🧮</div>
+                <div>
+                  <div class="step-label">Audit &amp; Koreksi Kalkulasi</div>
+                  <div class="step-sub">
+                    Deteksi &amp; perbaiki kesalahan hitung otomatis
+                  </div>
+                </div>
+                <div class="step-status wait">Waiting</div>
+              </div>
+
+              <div class="process-step">
+                <div class="step-icon am">📊</div>
+                <div>
+                  <div class="step-label">Push ke Google Sheets / Excel</div>
+                  <div class="step-sub">
+                    Format sesuai template pembukuan internal klien
+                  </div>
+                </div>
+                <div class="step-status wait">Waiting</div>
+              </div>
+
+              <!-- Result row -->
+              <div
+                style="
+                  padding: 14px 16px;
+                  background: rgba(52, 211, 153, 0.04);
+                  border-top: 1px solid var(--border-subtle);
+                "
+              >
+                <div
+                  style="
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    font-size: 0.72rem;
+                  "
+                >
+                  <span style="color: var(--text-muted)"
+                    >Terakhir diproses:</span
+                  >
+                  <span style="font-weight: 700; color: var(--em-400)"
+                    >12 transaksi · 0 error · 3.2 dtk ⚡</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating badge -->
+            <div class="card-float-badge" style="bottom: -14px; left: 24px">
+              <span
+                style="
+                  width: 8px;
+                  height: 8px;
+                  border-radius: 50%;
+                  background: var(--em-400);
+                  animation: blink 1.6s ease-in-out infinite;
+                "
+              ></span>
+              <span style="color: var(--em-400)">Sistem Aktif</span>
+              <span style="color: var(--text-muted)"
+                >· Powered by Gemini 2.0</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHANNEL TICKER -->
+    <div class="ticker-wrap">
+      <div class="ticker-inner">
+        <!-- set 1 -->
+        <div class="ticker-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#25D366">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"
+            />
+            <path
+              d="M11.5 0C5.149 0 0 5.149 0 11.5c0 2.027.529 3.929 1.456 5.574L0 23l6.104-1.427A11.45 11.45 0 0011.5 23C17.851 23 23 17.851 23 11.5S17.851 0 11.5 0zm0 21.05a9.525 9.525 0 01-4.865-1.336l-.35-.207-3.622.847.863-3.535-.228-.362A9.508 9.508 0 012 11.5C2 6.253 6.253 2 11.5 2S21 6.253 21 11.5 16.747 21.05 11.5 21.05z"
+            />
+          </svg>
+          WhatsApp Bot
+        </div>
+        <div class="ticker-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#4285F4">
+            <path
+              d="M6 2C4.9 2 4 2.9 4 4v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6H6zm0 2h7v5h5v11H6V4zm2 8v2h8v-2H8zm0 4v2h5v-2H8z"
+            />
+          </svg>
+          Google Drive
+        </div>
+        <div class="ticker-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#EA4335">
+            <path
+              d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"
+            />
+          </svg>
+          Email
+        </div>
+        <div class="ticker-item">
+          <svg
+            width="14"
+            height="14"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="#34D399"
+            stroke-width="2"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5m-13.5-9L12 3m0 0l4.5 4.5M12 3v13.5"
+            />
+          </svg>
+          Upload Langsung
+        </div>
+        <div class="ticker-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#34A853">
+            <path
+              d="M19.5 3h-15A1.5 1.5 0 003 4.5v15A1.5 1.5 0 004.5 21h15a1.5 1.5 0 001.5-1.5v-15A1.5 1.5 0 0019.5 3zm-9 13.5H7V7h3.5v9.5zM17 16.5h-3.5v-5H17v5zm0-7h-3.5V7H17v2.5z"
+            />
+          </svg>
+          Google Sheets Output
+        </div>
+        <div class="ticker-item">
+          <svg
+            width="14"
+            height="14"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="#A78BFA"
+            stroke-width="2"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z"
+            />
+          </svg>
+          Gemini 2.0 Flash AI
+        </div>
+        <div class="ticker-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#217346">
+            <path
+              d="M19 3H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V5a2 2 0 00-2-2zm-7 14l-5-5 1.4-1.4L12 14.2l7.6-7.6L21 8l-9 9z"
+            />
+          </svg>
+          Excel / XLSX Output
+        </div>
+        <!-- set 2 (duplicate for infinite loop) -->
+        <div class="ticker-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#25D366">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"
+            />
+            <path
+              d="M11.5 0C5.149 0 0 5.149 0 11.5c0 2.027.529 3.929 1.456 5.574L0 23l6.104-1.427A11.45 11.45 0 0011.5 23C17.851 23 23 17.851 23 11.5S17.851 0 11.5 0zm0 21.05a9.525 9.525 0 01-4.865-1.336l-.35-.207-3.622.847.863-3.535-.228-.362A9.508 9.508 0 012 11.5C2 6.253 6.253 2 11.5 2S21 6.253 21 11.5 16.747 21.05 11.5 21.05z"
+            />
+          </svg>
+          WhatsApp Bot
+        </div>
+        <div class="ticker-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#4285F4">
+            <path
+              d="M6 2C4.9 2 4 2.9 4 4v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6H6zm0 2h7v5h5v11H6V4zm2 8v2h8v-2H8zm0 4v2h5v-2H8z"
+            />
+          </svg>
+          Google Drive
+        </div>
+        <div class="ticker-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#EA4335">
+            <path
+              d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"
+            />
+          </svg>
+          Email
+        </div>
+        <div class="ticker-item">
+          <svg
+            width="14"
+            height="14"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="#34D399"
+            stroke-width="2"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5m-13.5-9L12 3m0 0l4.5 4.5M12 3v13.5"
+            />
+          </svg>
+          Upload Langsung
+        </div>
+        <div class="ticker-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#34A853">
+            <path
+              d="M19.5 3h-15A1.5 1.5 0 003 4.5v15A1.5 1.5 0 004.5 21h15a1.5 1.5 0 001.5-1.5v-15A1.5 1.5 0 0019.5 3zm-9 13.5H7V7h3.5v9.5zM17 16.5h-3.5v-5H17v5zm0-7h-3.5V7H17v2.5z"
+            />
+          </svg>
+          Google Sheets Output
+        </div>
+        <div class="ticker-item">
+          <svg
+            width="14"
+            height="14"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="#A78BFA"
+            stroke-width="2"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z"
+            />
+          </svg>
+          Gemini 2.0 Flash AI
+        </div>
+      </div>
+    </div>
+
+    <!-- RINGKASAN SISTEM -->
+    <section id="ringkasan" class="summary-section">
+      <div class="container">
+        <div class="row align-items-center g-5 mb-5">
+          <div class="col-lg-5 fu">
+            <div class="section-eyebrow em">Ringkasan Sistem</div>
+            <h2 class="section-title">
+              Dari Foto Nota,<br /><span class="grad-em"
+                >Langsung Tersusun Rapi</span
+              >
+            </h2>
+            <p class="section-desc">
+              Sistem Catat Digital membaca semua komponen teks, angka, dan
+              coretan di nota atau catatan keuanganmu secara otomatis — lalu
+              langsung tersusun rapi di Google Sheets atau Master Excel kantor
+              dalam hitungan detik.
+              <strong style="color: #fff">
+                Tanpa ada proses mengetik ulang oleh admin.</strong
+              >
+            </p>
+            <div class="d-flex gap-3 flex-wrap mt-4">
+              <div class="timeline-badge">
+                <svg
+                  width="15"
+                  height="15"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="var(--em-400)"
+                  stroke-width="2.2"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"
+                  />
+                </svg>
+                Proses &lt; 5 detik / nota
+              </div>
+              <div
+                class="timeline-badge"
+                style="
+                  background: rgba(167, 139, 250, 0.07);
+                  border-color: rgba(167, 139, 250, 0.2);
+                  color: var(--vi-400);
+                "
+              >
+                <svg
+                  width="15"
+                  height="15"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="var(--vi-400)"
+                  stroke-width="2.2"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z"
+                  />
+                </svg>
+                Gemini 2.0 Flash AI
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7 fu d1">
+            <div class="row g-3">
+              <div class="col-12">
+                <div
+                  class="flow-card glass-solid"
+                  style="border-color: rgba(52, 211, 153, 0.15)"
+                >
+                  <div
+                    class="flow-glow"
+                    style="
+                      width: 200px;
+                      height: 200px;
+                      background: var(--em-500);
+                      opacity: 0.05;
+                      top: -50px;
+                      right: -50px;
+                    "
+                  ></div>
+                  <div class="d-flex align-items-start gap-4">
+                    <div class="flow-icon-wrap em" style="flex-shrink: 0">
+                      <svg
+                        width="22"
+                        height="22"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="var(--em-400)"
+                        stroke-width="2"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.964-7.178z"
+                        />
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"
+                        />
+                      </svg>
+                    </div>
+                    <div>
+                      <div class="flow-title">AI Membaca Semua Komponen</div>
+                      <div class="flow-desc">
+                        Sistem membaca teks produk/jasa, nominal angka, tanggal
+                        transaksi, bahkan coretan dan koreksi manual yang sering
+                        ada di nota tulisan tangan — semuanya diproses oleh AI
+                        Vision berbasis Gemini 2.0 Flash.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div
+                  class="flow-card glass-solid"
+                  style="border-color: rgba(167, 139, 250, 0.15); height: 100%"
+                >
+                  <div class="flow-icon-wrap vi">
+                    <svg
+                      width="22"
+                      height="22"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="var(--vi-400)"
+                      stroke-width="2"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z"
+                      />
+                    </svg>
+                  </div>
+                  <div class="flow-title">Audit Kalkulasi Otomatis</div>
+                  <div class="flow-desc">
+                    Setiap total dan subtotal dicek ulang oleh AI. Jika ada
+                    kesalahan hitung, sistem menandai dan mengoreksinya otomatis
+                    sebelum data masuk ke Sheets.
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div
+                  class="flow-card glass-solid"
+                  style="border-color: rgba(251, 191, 36, 0.12); height: 100%"
+                >
+                  <div class="flow-icon-wrap am">
+                    <svg
+                      width="22"
+                      height="22"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="var(--amber)"
+                      stroke-width="2"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M3.375 19.5h17.25m-17.25 0a1.125 1.125 0 01-1.125-1.125M3.375 19.5h1.5C5.496 19.5 6 18.996 6 18.375m-3.75.125V5.625m0 12.75v-1.5c0-.621.504-1.125 1.125-1.125m18.375 2.625V5.625m0 12.75c0 .621-.504 1.125-1.125 1.125m1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125m0 3.75h-1.5A1.125 1.125 0 0118 18.375M20.625 4.5H3.375m17.25 0c.621 0 1.125.504 1.125 1.125M20.625 4.5h-1.5C18.504 4.5 18 5.004 18 5.625m3.75-.125v1.5c0 .621-.504 1.125-1.125 1.125M3.375 4.5c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125m0-3.75h1.5A1.125 1.125 0 016 5.625"
+                      />
+                    </svg>
+                  </div>
+                  <div class="flow-title">Langsung ke Sheets/Excel</div>
+                  <div class="flow-desc">
+                    Data tersusun sesuai format pembukuan internal kamu. Tidak
+                    perlu copy-paste, tidak perlu admin mengetik ulang.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider-glow" />
+
+    <!-- CAKUPAN KERJA -->
+    <section id="cakupan" class="scope-section">
+      <div class="container">
+        <div class="text-center mb-5 fu">
+          <div class="section-eyebrow vi justify-content-center">
+            Cakupan Kerja
+          </div>
+          <h2 class="section-title">
+            Yang Kami Kerjakan<br /><span class="grad-vi"
+              >untuk Bisnis Kamu</span
+            >
+          </h2>
+          <p
+            style="
+              color: var(--text-secondary);
+              font-size: 0.92rem;
+              max-width: 500px;
+              margin: 0 auto;
+            "
+          >
+            Dari nol sampai sistem berjalan — kami tangani semua konfigurasi
+            teknis agar kamu bisa langsung pakai.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Kolom kiri: 4 cakupan kerja -->
+          <div class="col-lg-8">
+            <div class="row g-3">
+              <!-- 1: Integrasi Jalur Data -->
+              <div class="col-12 fu">
+                <div class="scope-card">
+                  <div class="scope-header">
+                    <div
+                      class="scope-header-icon"
+                      style="
+                        background: rgba(52, 211, 153, 0.1);
+                        border: 1px solid rgba(52, 211, 153, 0.2);
+                      "
+                    >
+                      <svg
+                        width="20"
+                        height="20"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="var(--em-400)"
+                        stroke-width="2"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          d="M7.5 21L3 16.5m0 0L7.5 12M3 16.5h13.5m0-13.5L21 7.5m0 0L16.5 12M21 7.5H7.5"
+                        />
+                      </svg>
+                    </div>
+                    <div>
+                      <div class="scope-header-title">
+                        1 — Integrasi Jalur Penerimaan Data
+                      </div>
+                      <div class="scope-header-sub">
+                        Pilih satu atau kombinasi jalur sesuai kebutuhan
+                        operasional kamu
+                      </div>
+                    </div>
+                  </div>
+                  <div class="scope-item">
+                    <div class="scope-check em">
+                      <svg
+                        width="12"
+                        height="12"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="var(--em-400)"
+                        stroke-width="3"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          d="M5 13l4 4L19 7"
+                        />
+                      </svg>
+                    </div>
+                    <div>
+                      <div class="scope-item-title">WhatsApp Bot</div>
+                      <div class="scope-item-desc">
+                        Kirim foto nota langsung dari WhatsApp — bot menerima,
+                        memproses, dan membalas konfirmasi otomatis.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="scope-item">
+                    <div class="scope-check em">
+                      <svg
+                        width="12"
+                        height="12"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="var(--em-400)"
+                        stroke-width="3"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          d="M5 13l4 4L19 7"
+                        />
+                      </svg>
+                    </div>
+                    <div>
+                      <div class="scope-item-title">Google Drive Folder</div>
+                      <div class="scope-item-desc">
+                        Simpan foto di folder Drive tertentu — sistem otomatis
+                        memproses file baru yang masuk.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="scope-item">
+                    <div class="scope-check em">
+                      <svg
+                        width="12"
+                        height="12"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="var(--em-400)"
+                        stroke-width="3"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          d="M5 13l4 4L19 7"
+                        />
+                      </svg>
+                    </div>
+                    <div>
+                      <div class="scope-item-title">Email Attachment</div>
+                      <div class="scope-item-desc">
+                        Kirim email berisi foto nota — sistem membaca attachment
+                        dan langsung memproses.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="scope-item" style="border-bottom: none">
+                    <div class="scope-check em">
+                      <svg
+                        width="12"
+                        height="12"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="var(--em-400)"
+                        stroke-width="3"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          d="M5 13l4 4L19 7"
+                        />
+                      </svg>
+                    </div>
+                    <div>
+                      <div class="scope-item-title">
+                        Upload Langsung (Web App)
+                      </div>
+                      <div class="scope-item-desc">
+                        Antarmuka web sederhana untuk upload foto dan download
+                        hasil Excel secara langsung — seperti demo produk kami.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 2: Kalibrasi Prompt AI -->
+              <div class="col-md-6 fu d1">
+                <div class="scope-card" style="height: 100%">
+                  <div class="scope-header">
+                    <div
+                      class="scope-header-icon"
+                      style="
+                        background: rgba(167, 139, 250, 0.1);
+                        border: 1px solid rgba(167, 139, 250, 0.2);
+                      "
+                    >
+                      <svg
+                        width="20"
+                        height="20"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="var(--vi-400)"
+                        stroke-width="2"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z"
+                        />
+                      </svg>
+                    </div>
+                    <div>
+                      <div class="scope-header-title">
+                        2 — Kalibrasi Prompt AI
+                      </div>
+                      <div class="scope-header-sub">
+                        AI disesuaikan dengan format data klien
+                      </div>
+                    </div>
+                  </div>
+                  <div class="scope-item">
+                    <div class="scope-check vi">
+                      <svg
+                        width="12"
+                        height="12"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="var(--vi-400)"
+                        stroke-width="3"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          d="M5 13l4 4L19 7"
+                        />
+                      </svg>
+                    </div>
+                    <div>
+                      <div class="scope-item-title">
+                        Analisa sampel nota klien
+                      </div>
+                      <div class="scope-item-desc">
+                        Kami mempelajari format catatan keuangan spesifik bisnis
+                        kamu.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="scope-item">
+                    <div class="scope-check vi">
+                      <svg
+                        width="12"
+                        height="12"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="var(--vi-400)"
+                        stroke-width="3"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          d="M5 13l4 4L19 7"
+                        />
+                      </svg>
+                    </div>
+                    <div>
+                      <div class="scope-item-title">
+                        Tuning akurasi pembacaan
+                      </div>
+                      <div class="scope-item-desc">
+                        Iterasi prompt hingga akurasi ≥95% untuk format data
+                        klien.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="scope-item" style="border-bottom: none">
+                    <div class="scope-check vi">
+                      <svg
+                        width="12"
+                        height="12"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="var(--vi-400)"
+                        stroke-width="3"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          d="M5 13l4 4L19 7"
+                        />
+                      </svg>
+                    </div>
+                    <div>
+                      <div class="scope-item-title">
+                        Konfigurasi deteksi income/expense
+                      </div>
+                      <div class="scope-item-desc">
+                        AI memahami konteks bisnis klien untuk klasifikasi
+                        transaksi yang tepat.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 3: Integrasi Google Sheets/Excel -->
+              <div class="col-md-6 fu d2">
+                <div class="scope-card" style="height: 100%">
+                  <div class="scope-header">
+                    <div
+                      class="scope-header-icon"
+                      style="
+                        background: rgba(251, 191, 36, 0.1);
+                        border: 1px solid rgba(251, 191, 36, 0.2);
+                      "
+                    >
+                      <svg
+                        width="20"
+                        height="20"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="var(--amber)"
+                        stroke-width="2"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          d="M3.375 19.5h17.25m-17.25 0a1.125 1.125 0 01-1.125-1.125M3.375 19.5h1.5C5.496 19.5 6 18.996 6 18.375m-3.75.125V5.625m0 12.75v-1.5c0-.621.504-1.125 1.125-1.125m18.375 2.625V5.625m0 12.75c0 .621-.504 1.125-1.125 1.125m1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125m0 3.75h-1.5A1.125 1.125 0 0118 18.375"
+                        />
+                      </svg>
+                    </div>
+                    <div>
+                      <div class="scope-header-title">
+                        3 — Integrasi Sheets/Excel
+                      </div>
+                      <div class="scope-header-sub">
+                        Sesuai format pembukuan internal klien
+                      </div>
+                    </div>
+                  </div>
+                  <div class="scope-item">
+                    <div class="scope-check am">
+                      <svg
+                        width="12"
+                        height="12"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="var(--amber)"
+                        stroke-width="3"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          d="M5 13l4 4L19 7"
+                        />
+                      </svg>
+                    </div>
+                    <div>
+                      <div class="scope-item-title">
+                        Mapping kolom sesuai template
+                      </div>
+                      <div class="scope-item-desc">
+                        Output data disesuaikan persis dengan format spreadsheet
+                        yang sudah kamu pakai.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="scope-item">
+                    <div class="scope-check am">
+                      <svg
+                        width="12"
+                        height="12"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="var(--amber)"
+                        stroke-width="3"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          d="M5 13l4 4L19 7"
+                        />
+                      </svg>
+                    </div>
+                    <div>
+                      <div class="scope-item-title">
+                        Auto-append ke sheet yang ada
+                      </div>
+                      <div class="scope-item-desc">
+                        Data baru ditambahkan otomatis ke baris selanjutnya
+                        tanpa menimpa data lama.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="scope-item" style="border-bottom: none">
+                    <div class="scope-check am">
+                      <svg
+                        width="12"
+                        height="12"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="var(--amber)"
+                        stroke-width="3"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          d="M5 13l4 4L19 7"
+                        />
+                      </svg>
+                    </div>
+                    <div>
+                      <div class="scope-item-title">
+                        Ringkasan &amp; rekap otomatis
+                      </div>
+                      <div class="scope-item-desc">
+                        Total pemasukan, pengeluaran, dan selisih bersih
+                        terupdate secara real-time.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kolom kanan: uji coba + timeline -->
+          <div class="col-lg-4 fu d1">
+            <div class="d-flex flex-column gap-3 h-100">
+              <!-- Uji Coba Card -->
+              <div class="scope-card" style="flex: 1">
+                <div
+                  class="scope-header"
+                  style="background: rgba(251, 191, 36, 0.03)"
+                >
+                  <div
+                    class="scope-header-icon"
+                    style="
+                      background: rgba(251, 191, 36, 0.1);
+                      border: 1px solid rgba(251, 191, 36, 0.2);
+                    "
+                  >
+                    <svg
+                      width="20"
+                      height="20"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="var(--amber)"
+                      stroke-width="2"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+                      />
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="scope-header-title">4 — Masa Uji Coba</div>
+                    <div class="scope-header-sub">
+                      Validasi akurasi bersama klien
+                    </div>
+                  </div>
+                </div>
+                <div style="padding: 20px 24px">
+                  <div
+                    style="
+                      font-family: var(--font-display);
+                      font-size: 2.8rem;
+                      font-weight: 800;
+                      line-height: 1;
+                      margin-bottom: 4px;
+                    "
+                  >
+                    <span class="grad-em">3–5</span>
+                  </div>
+                  <div
+                    style="
+                      font-size: 0.82rem;
+                      color: var(--text-muted);
+                      margin-bottom: 16px;
+                    "
+                  >
+                    Hari Uji Coba Aktif
+                  </div>
+                  <p
+                    style="
+                      font-size: 0.82rem;
+                      color: var(--text-secondary);
+                      line-height: 1.65;
+                      margin-bottom: 16px;
+                    "
+                  >
+                    Kami melakukan uji coba menggunakan data nyata milik klien
+                    selama 3–5 hari untuk memastikan akurasi pembacaan dan
+                    format output sudah sempurna sebelum sistem digunakan secara
+                    penuh.
+                  </p>
+                  <div class="d-flex flex-column gap-2">
+                    <div
+                      style="
+                        display: flex;
+                        align-items: center;
+                        gap: 8px;
+                        font-size: 0.78rem;
+                        color: var(--text-secondary);
+                      "
+                    >
+                      <div
+                        style="
+                          width: 16px;
+                          height: 16px;
+                          border-radius: 5px;
+                          background: rgba(251, 191, 36, 0.15);
+                          display: flex;
+                          align-items: center;
+                          justify-content: center;
+                          flex-shrink: 0;
+                        "
+                      >
+                        <svg
+                          width="9"
+                          height="9"
+                          fill="none"
+                          viewBox="0 0 24 24"
+                          stroke="var(--amber)"
+                          stroke-width="3"
+                        >
+                          <path
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            d="M5 13l4 4L19 7"
+                          />
+                        </svg>
+                      </div>
+                      Revisi prompt AI gratis selama uji coba
+                    </div>
+                    <div
+                      style="
+                        display: flex;
+                        align-items: center;
+                        gap: 8px;
+                        font-size: 0.78rem;
+                        color: var(--text-secondary);
+                      "
+                    >
+                      <div
+                        style="
+                          width: 16px;
+                          height: 16px;
+                          border-radius: 5px;
+                          background: rgba(251, 191, 36, 0.15);
+                          display: flex;
+                          align-items: center;
+                          justify-content: center;
+                          flex-shrink: 0;
+                        "
+                      >
+                        <svg
+                          width="9"
+                          height="9"
+                          fill="none"
+                          viewBox="0 0 24 24"
+                          stroke="var(--amber)"
+                          stroke-width="3"
+                        >
+                          <path
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            d="M5 13l4 4L19 7"
+                          />
+                        </svg>
+                      </div>
+                      Laporan akurasi harian dikirim ke klien
+                    </div>
+                    <div
+                      style="
+                        display: flex;
+                        align-items: center;
+                        gap: 8px;
+                        font-size: 0.78rem;
+                        color: var(--text-secondary);
+                      "
+                    >
+                      <div
+                        style="
+                          width: 16px;
+                          height: 16px;
+                          border-radius: 5px;
+                          background: rgba(251, 191, 36, 0.15);
+                          display: flex;
+                          align-items: center;
+                          justify-content: center;
+                          flex-shrink: 0;
+                        "
+                      >
+                        <svg
+                          width="9"
+                          height="9"
+                          fill="none"
+                          viewBox="0 0 24 24"
+                          stroke="var(--amber)"
+                          stroke-width="3"
+                        >
+                          <path
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            d="M5 13l4 4L19 7"
+                          />
+                        </svg>
+                      </div>
+                      Penyesuaian format output jika diperlukan
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Estimasi Waktu Card -->
+              <div
+                class="glass-solid"
+                style="
+                  border-radius: var(--radius-card);
+                  padding: 24px;
+                  border-color: rgba(52, 211, 153, 0.18);
+                "
+              >
+                <div
+                  style="
+                    font-size: 0.7rem;
+                    font-weight: 700;
+                    text-transform: uppercase;
+                    letter-spacing: 0.1em;
+                    color: var(--em-400);
+                    margin-bottom: 12px;
+                  "
+                >
+                  ⏱ Estimasi Waktu Pengerjaan
+                </div>
+                <div
+                  style="
+                    font-family: var(--font-display);
+                    font-size: 3rem;
+                    font-weight: 800;
+                    color: #fff;
+                    line-height: 1;
+                    margin-bottom: 4px;
+                  "
+                >
+                  7
+                  <span style="font-size: 1.4rem; color: var(--text-secondary)"
+                    >Hari Kerja</span
+                  >
+                </div>
+                <div
+                  style="
+                    font-size: 0.78rem;
+                    color: var(--text-muted);
+                    line-height: 1.6;
+                    margin-top: 10px;
+                  "
+                >
+                  Dari onboarding hingga sistem live dan siap pakai, termasuk
+                  masa uji coba dan revisi.
+                </div>
+                <div
+                  style="
+                    height: 1px;
+                    background: var(--border-subtle);
+                    margin: 16px 0;
+                  "
+                ></div>
+                <!-- Mini timeline -->
+                <div style="display: flex; flex-direction: column; gap: 0">
+                  <div
+                    style="
+                      display: flex;
+                      align-items: center;
+                      gap: 10px;
+                      padding: 6px 0;
+                    "
+                  >
+                    <div
+                      style="
+                        width: 26px;
+                        height: 26px;
+                        border-radius: 50%;
+                        background: rgba(52, 211, 153, 0.15);
+                        border: 1px solid rgba(52, 211, 153, 0.3);
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        font-size: 0.65rem;
+                        font-weight: 700;
+                        color: var(--em-400);
+                        flex-shrink: 0;
+                      "
+                    >
+                      1
+                    </div>
+                    <div style="flex: 1">
+                      <div
+                        style="
+                          font-size: 0.75rem;
+                          font-weight: 700;
+                          color: #fff;
+                        "
+                      >
+                        Onboarding &amp; Setup
+                      </div>
+                      <div style="font-size: 0.68rem; color: var(--text-muted)">
+                        Hari 1–2
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    style="
+                      width: 1px;
+                      height: 14px;
+                      background: rgba(52, 211, 153, 0.2);
+                      margin-left: 13px;
+                    "
+                  ></div>
+                  <div
+                    style="
+                      display: flex;
+                      align-items: center;
+                      gap: 10px;
+                      padding: 6px 0;
+                    "
+                  >
+                    <div
+                      style="
+                        width: 26px;
+                        height: 26px;
+                        border-radius: 50%;
+                        background: rgba(167, 139, 250, 0.15);
+                        border: 1px solid rgba(167, 139, 250, 0.3);
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        font-size: 0.65rem;
+                        font-weight: 700;
+                        color: var(--vi-400);
+                        flex-shrink: 0;
+                      "
+                    >
+                      2
+                    </div>
+                    <div>
+                      <div
+                        style="
+                          font-size: 0.75rem;
+                          font-weight: 700;
+                          color: #fff;
+                        "
+                      >
+                        Integrasi &amp; Kalibrasi AI
+                      </div>
+                      <div style="font-size: 0.68rem; color: var(--text-muted)">
+                        Hari 3–4
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    style="
+                      width: 1px;
+                      height: 14px;
+                      background: rgba(167, 139, 250, 0.2);
+                      margin-left: 13px;
+                    "
+                  ></div>
+                  <div
+                    style="
+                      display: flex;
+                      align-items: center;
+                      gap: 10px;
+                      padding: 6px 0;
+                    "
+                  >
+                    <div
+                      style="
+                        width: 26px;
+                        height: 26px;
+                        border-radius: 50%;
+                        background: rgba(251, 191, 36, 0.12);
+                        border: 1px solid rgba(251, 191, 36, 0.25);
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        font-size: 0.65rem;
+                        font-weight: 700;
+                        color: var(--amber);
+                        flex-shrink: 0;
+                      "
+                    >
+                      3
+                    </div>
+                    <div>
+                      <div
+                        style="
+                          font-size: 0.75rem;
+                          font-weight: 700;
+                          color: #fff;
+                        "
+                      >
+                        Uji Coba &amp; Finalisasi
+                      </div>
+                      <div style="font-size: 0.68rem; color: var(--text-muted)">
+                        Hari 5–7
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider-glow" />
+
+    <!-- NILAI INVESTASI (PRICING) -->
+    <section id="investasi" class="pricing-section">
+      <div class="container">
+        <div class="text-center mb-5 fu">
+          <div class="section-eyebrow amb justify-content-center">
+            Nilai Investasi
+          </div>
+          <h2 class="section-title">
+            Transparan,<br /><span class="grad-em"
+              >Tanpa Biaya Tersembunyi</span
+            >
+          </h2>
+          <p
+            style="
+              color: var(--text-secondary);
+              font-size: 0.92rem;
+              max-width: 480px;
+              margin: 0 auto;
+            "
+          >
+            Dua komponen biaya yang jelas — setup sekali bayar dan layanan
+            bulanan yang mencakup semua kebutuhan operasional sistem.
+          </p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+          <!-- Card 1: Setup -->
+          <div class="col-md-6 col-lg-5 fu d1">
+            <div class="price-card primary">
+              <div
+                class="price-glow"
+                style="
+                  width: 200px;
+                  height: 200px;
+                  background: var(--em-500);
+                  opacity: 0.06;
+                  top: -60px;
+                  right: -60px;
+                "
+              ></div>
+
+              <div class="price-tag-label em">
+                <svg
+                  width="12"
+                  height="12"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="var(--em-400)"
+                  stroke-width="2.5"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M11.42 15.17L17.25 21A2.652 2.652 0 0021 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 11-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 004.486-6.336l-3.276 3.277a3.004 3.004 0 01-2.25-2.25l3.276-3.276a4.5 4.5 0 00-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437l1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008z"
+                  />
+                </svg>
+                Implementasi &amp; Setup Awal
+              </div>
+
+              <h3 class="price-title">Setup Sistem Lengkap</h3>
+              <p class="price-subtitle">
+                Bayar sekali, sistem langsung jalan. Mencakup seluruh proses
+                setup dari awal hingga live.
+              </p>
+
+              <div class="price-amount">
+                <span class="currency">Rp</span>
+                <span class="value">500</span>
+                <span style="font-size: 1.5rem; color: #fff">.000</span>
+              </div>
+              <p class="price-note">
+                Pembayaran satu kali · Tanpa kontrak jangka panjang
+              </p>
+
+              <div class="price-divider"></div>
+
+              <div class="price-feature">
+                <div class="chk em">
+                  <svg
+                    width="10"
+                    height="10"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="var(--em-400)"
+                    stroke-width="3"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M5 13l4 4L19 7"
+                    />
+                  </svg>
+                </div>
+                Integrasi jalur penerimaan data (pilihan: WA Bot, Drive, Email,
+                atau Upload Web)
+              </div>
+              <div class="price-feature">
+                <div class="chk em">
+                  <svg
+                    width="10"
+                    height="10"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="var(--em-400)"
+                    stroke-width="3"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M5 13l4 4L19 7"
+                    />
+                  </svg>
+                </div>
+                Kalibrasi Prompt AI untuk format data spesifik klien
+              </div>
+              <div class="price-feature">
+                <div class="chk em">
+                  <svg
+                    width="10"
+                    height="10"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="var(--em-400)"
+                    stroke-width="3"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M5 13l4 4L19 7"
+                    />
+                  </svg>
+                </div>
+                Integrasi Google Sheets / Excel sesuai template pembukuan
+              </div>
+              <div class="price-feature">
+                <div class="chk em">
+                  <svg
+                    width="10"
+                    height="10"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="var(--em-400)"
+                    stroke-width="3"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M5 13l4 4L19 7"
+                    />
+                  </svg>
+                </div>
+                Uji coba 3–5 hari dengan data nyata klien
+              </div>
+              <div class="price-feature">
+                <div class="chk em">
+                  <svg
+                    width="10"
+                    height="10"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="var(--em-400)"
+                    stroke-width="3"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M5 13l4 4L19 7"
+                    />
+                  </svg>
+                </div>
+                Estimasi pengerjaan
+                <strong style="color: #fff">7 Hari Kerja</strong>
+              </div>
+
+              <div class="price-divider"></div>
+              <a
+                href="#demo"
+                class="btn-em"
+                style="width: 100%; justify-content: center; margin-top: 4px"
+              >
+                Mulai Setup Sekarang
+              </a>
+            </div>
+          </div>
+
+          <!-- Card 2: Bulanan -->
+          <div class="col-md-6 col-lg-5 fu d2">
+            <div class="price-card recurring">
+              <div
+                class="price-glow"
+                style="
+                  width: 220px;
+                  height: 220px;
+                  background: var(--vi-500);
+                  opacity: 0.08;
+                  bottom: -60px;
+                  left: -60px;
+                "
+              ></div>
+              <div class="popular-tag">Layanan Lanjutan</div>
+
+              <div class="price-tag-label vi">
+                <svg
+                  width="12"
+                  height="12"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="var(--vi-400)"
+                  stroke-width="2.5"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M19.5 12c0-1.232-.046-2.453-.138-3.662a4.006 4.006 0 00-3.7-3.7 48.678 48.678 0 00-7.324 0 4.006 4.006 0 00-3.7 3.7c-.017.22-.032.441-.046.662M19.5 12l3-3m-3 3l-3-3m-12 3c0 1.232.046 2.453.138 3.662a4.006 4.006 0 003.7 3.7 48.656 48.656 0 007.324 0 4.006 4.006 0 003.7-3.7c.017-.22.032-.441.046-.662M4.5 12l3 3m-3-3l-3 3"
+                  />
+                </svg>
+                Layanan Bulanan
+              </div>
+
+              <h3 class="price-title">Pemeliharaan &amp; Operasional</h3>
+              <p class="price-subtitle">
+                Semua yang dibutuhkan agar sistem berjalan lancar setiap
+                bulannya — kamu fokus bisnis, kami handle teknis.
+              </p>
+
+              <div class="price-amount">
+                <span class="currency">Rp</span>
+                <span class="value" style="color: var(--vi-400)">1.500</span>
+                <span style="font-size: 1.5rem; color: #fff">.000</span>
+                <span class="period">/ Bulan</span>
+              </div>
+              <p class="price-note">
+                Tagihan bulanan · Bisa dibatalkan kapan saja
+              </p>
+
+              <div
+                class="price-divider"
+                style="background: rgba(167, 139, 250, 0.15)"
+              ></div>
+
+              <div class="price-feature">
+                <div class="chk vi">
+                  <svg
+                    width="10"
+                    height="10"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="var(--vi-400)"
+                    stroke-width="3"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M5 13l4 4L19 7"
+                    />
+                  </svg>
+                </div>
+                Pemeliharaan server &amp; infrastruktur sistem aktif 24/7
+              </div>
+              <div class="price-feature">
+                <div class="chk vi">
+                  <svg
+                    width="10"
+                    height="10"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="var(--vi-400)"
+                    stroke-width="3"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M5 13l4 4L19 7"
+                    />
+                  </svg>
+                </div>
+                Biaya token API AI (Gemini) — tidak ada biaya tambahan per nota
+              </div>
+              <div class="price-feature">
+                <div class="chk vi">
+                  <svg
+                    width="10"
+                    height="10"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="var(--vi-400)"
+                    stroke-width="3"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M5 13l4 4L19 7"
+                    />
+                  </svg>
+                </div>
+                Penanganan error teknis &amp; monitoring performa
+              </div>
+              <div class="price-feature">
+                <div class="chk vi">
+                  <svg
+                    width="10"
+                    height="10"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="var(--vi-400)"
+                    stroke-width="3"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M5 13l4 4L19 7"
+                    />
+                  </svg>
+                </div>
+                Update &amp; penyesuaian minor jika ada perubahan format
+              </div>
+              <div class="price-feature">
+                <div class="chk vi">
+                  <svg
+                    width="10"
+                    height="10"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="var(--vi-400)"
+                    stroke-width="3"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M5 13l4 4L19 7"
+                    />
+                  </svg>
+                </div>
+                Dukungan teknis via WhatsApp pada hari kerja
+              </div>
+
+              <div
+                class="price-divider"
+                style="background: rgba(167, 139, 250, 0.15)"
+              ></div>
+              <a
+                href="#demo"
+                class="btn-vi"
+                style="width: 100%; justify-content: center; margin-top: 4px"
+              >
+                Konsultasi Gratis Dulu
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pricing note -->
+        <div class="text-center mt-5 fu d3">
+          <div
+            class="glass-solid d-inline-flex align-items-center gap-3 px-5 py-3"
+            style="border-radius: 14px; border-color: rgba(52, 211, 153, 0.15)"
+          >
+            <svg
+              width="18"
+              height="18"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="var(--em-400)"
+              stroke-width="2"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"
+              />
+            </svg>
+            <span style="font-size: 0.82rem; color: var(--text-secondary)">
+              Tidak ada kontrak jangka panjang · Harga sudah all-in · Tanpa
+              biaya setup tersembunyi
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider-glow" />
+
+    <!-- ANGKA KEPERCAYAAN -->
+    <section class="trust-section">
+      <div class="container">
+        <div class="row g-3">
+          <div class="col-6 col-md-3 fu">
+            <div class="trust-item">
+              <div
+                class="trust-icon"
+                style="background: rgba(52, 211, 153, 0.1)"
+              >
+                ⚡
+              </div>
+              <div class="trust-num text-em">&lt;5 dtk</div>
+              <div class="trust-desc">
+                Proses rata-rata per nota atau catatan keuangan
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3 fu d1">
+            <div class="trust-item">
+              <div
+                class="trust-icon"
+                style="background: rgba(167, 139, 250, 0.1)"
+              >
+                🎯
+              </div>
+              <div class="trust-num text-vi">98%</div>
+              <div class="trust-desc">
+                Akurasi pembacaan tulisan tangan setelah kalibrasi
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3 fu d2">
+            <div class="trust-item">
+              <div
+                class="trust-icon"
+                style="background: rgba(251, 191, 36, 0.1)"
+              >
+                📅
+              </div>
+              <div class="trust-num text-amb">7 HK</div>
+              <div class="trust-desc">
+                Estimasi dari onboarding hingga sistem live
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3 fu d3">
+            <div class="trust-item">
+              <div
+                class="trust-icon"
+                style="background: rgba(52, 211, 153, 0.1)"
+              >
+                🔄
+              </div>
+              <div class="trust-num text-em">0 Ketik</div>
+              <div class="trust-desc">
+                Nol pengetikan ulang oleh admin setelah sistem live
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEMO CTA — LINK KE APP DEMO -->
+    <section id="demo" class="demo-section">
+      <div class="container">
+        <div class="demo-card">
+          <!-- Background glow blobs inside card -->
+          <div
+            style="
+              position: absolute;
+              width: 300px;
+              height: 300px;
+              border-radius: 50%;
+              background: var(--em-500);
+              opacity: 0.07;
+              filter: blur(80px);
+              top: -80px;
+              left: -60px;
+              pointer-events: none;
+            "
+          ></div>
+          <div
+            style="
+              position: absolute;
+              width: 250px;
+              height: 250px;
+              border-radius: 50%;
+              background: var(--vi-500);
+              opacity: 0.07;
+              filter: blur(80px);
+              bottom: -60px;
+              right: -40px;
+              pointer-events: none;
+            "
+          ></div>
+
+          <div
+            class="row align-items-center g-5"
+            style="position: relative; z-index: 2"
+          >
+            <!-- LEFT text -->
+            <div class="col-lg-6 fu">
+              <div class="badge-pill em mb-4">
+                <span class="dot-live"></span>
+                Demo Produk Aktif — Coba Gratis
+              </div>
+
+              <h2 class="demo-title">
+                Lihat Sendiri<br />
+                Cara Kerjanya —<br />
+                <span class="grad-em">Langsung Coba</span>
+              </h2>
+
+              <p class="demo-sub">
+                Kami sudah membangun demo aplikasi CatatDigital yang bisa kamu
+                gunakan sekarang juga. Upload foto nota warung atau catatan
+                keuangan apapun, dan lihat AI kami bekerja dalam hitungan detik.
+              </p>
+
+              <div class="d-flex flex-column flex-sm-row flex-wrap gap-3">
+                <!--
+                GANTI HREF DI BAWAH INI DENGAN URL DEMO KAMU
+                Contoh: href="https://demo.catatdigital.id"
+                        href="https://app.catatdigital.id/demo"
+              -->
+                <a
+                  href="https://catat-digital-977166633456.europe-west1.run.app/"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn-em"
+                >
+                  <svg
+                    width="18"
+                    height="18"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    stroke-width="2.2"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.347a1.125 1.125 0 010 1.972l-11.54 6.347c-.75.412-1.667-.13-1.667-.986V5.653z"
+                    />
+                  </svg>
+                  Buka Demo Aplikasi
+                  <svg
+                    width="13"
+                    height="13"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"
+                    />
+                  </svg>
+                </a>
+
+                <a
+                  href="https://wa.me/YOUR_WHATSAPP_NUMBER?text=Halo%2C%20saya%20tertarik%20dengan%20CatatDigital.%20Boleh%20konsultasi%3F"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn-outline"
+                >
+                  <svg
+                    width="17"
+                    height="17"
+                    viewBox="0 0 24 24"
+                    fill="#25D366"
+                  >
+                    <path
+                      d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"
+                    />
+                    <path
+                      d="M11.5 0C5.149 0 0 5.149 0 11.5c0 2.027.529 3.929 1.456 5.574L0 23l6.104-1.427A11.45 11.45 0 0011.5 23C17.851 23 23 17.851 23 11.5S17.851 0 11.5 0zm0 21.05a9.525 9.525 0 01-4.865-1.336l-.35-.207-3.622.847.863-3.535-.228-.362A9.508 9.508 0 012 11.5C2 6.253 6.253 2 11.5 2S21 6.253 21 11.5 16.747 21.05 11.5 21.05z"
+                    />
+                  </svg>
+                  Konsultasi via WhatsApp
+                </a>
+              </div>
+
+              <!-- Feature checklist -->
+              <div class="d-flex flex-column gap-2 mt-4">
+                <div
+                  style="
+                    display: flex;
+                    align-items: center;
+                    gap: 9px;
+                    font-size: 0.82rem;
+                    color: var(--text-secondary);
+                  "
+                >
+                  <svg
+                    width="16"
+                    height="16"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="var(--em-400)"
+                    stroke-width="2.5"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M5 13l4 4L19 7"
+                    />
+                  </svg>
+                  Tidak perlu daftar akun untuk mencoba demo
+                </div>
+                <div
+                  style="
+                    display: flex;
+                    align-items: center;
+                    gap: 9px;
+                    font-size: 0.82rem;
+                    color: var(--text-secondary);
+                  "
+                >
+                  <svg
+                    width="16"
+                    height="16"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="var(--em-400)"
+                    stroke-width="2.5"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M5 13l4 4L19 7"
+                    />
+                  </svg>
+                  Upload foto nota — hasil Excel langsung terdownload
+                </div>
+                <div
+                  style="
+                    display: flex;
+                    align-items: center;
+                    gap: 9px;
+                    font-size: 0.82rem;
+                    color: var(--text-secondary);
+                  "
+                >
+                  <svg
+                    width="16"
+                    height="16"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="var(--em-400)"
+                    stroke-width="2.5"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M5 13l4 4L19 7"
+                    />
+                  </svg>
+                  Foto kamu tidak disimpan di server kami
+                </div>
+              </div>
+            </div>
+
+            <!-- RIGHT browser mockup -->
+            <div class="col-lg-6 fu d1">
+              <div class="browser-mock">
+                <div class="browser-bar">
+                  <div class="browser-dots">
+                    <div
+                      class="browser-dot"
+                      style="background: rgba(239, 68, 68, 0.6)"
+                    ></div>
+                    <div
+                      class="browser-dot"
+                      style="background: rgba(251, 191, 36, 0.6)"
+                    ></div>
+                    <div
+                      class="browser-dot"
+                      style="background: rgba(52, 211, 153, 0.6)"
+                    ></div>
+                  </div>
+                  <div class="browser-url">
+                    <span class="lock">🔒</span>
+                    <!--
+                    GANTI URL INI DENGAN URL DEMO KAMU
+                  -->
+                    <span>app.catatdigital.id/demo</span>
+                  </div>
+                </div>
+                <div class="browser-body">
+                  <!-- Mini header -->
+                  <div
+                    style="
+                      display: flex;
+                      align-items: center;
+                      gap: 8px;
+                      margin-bottom: 14px;
+                      padding-bottom: 10px;
+                      border-bottom: 1px solid var(--border-subtle);
+                    "
+                  >
+                    <div
+                      style="
+                        width: 24px;
+                        height: 24px;
+                        border-radius: 7px;
+                        background: linear-gradient(
+                          135deg,
+                          var(--em-400),
+                          var(--em-600)
+                        );
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                      "
+                    >
+                      <svg
+                        width="12"
+                        height="12"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                      >
+                        <path
+                          d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"
+                          stroke="#fff"
+                          stroke-width="2.5"
+                          stroke-linecap="round"
+                        />
+                        <rect
+                          x="9"
+                          y="3"
+                          width="6"
+                          height="4"
+                          rx="1"
+                          stroke="#fff"
+                          stroke-width="2.5"
+                        />
+                      </svg>
+                    </div>
+                    <span
+                      style="
+                        font-family: var(--font-display);
+                        font-size: 0.85rem;
+                        color: #fff;
+                        font-weight: 700;
+                      "
+                      >Catat<span style="color: var(--em-400)"
+                        >Digital</span
+                      ></span
+                    >
+                    <div
+                      style="
+                        margin-left: auto;
+                        font-size: 0.6rem;
+                        padding: 2px 7px;
+                        border-radius: 99px;
+                        background: rgba(52, 211, 153, 0.12);
+                        border: 1px solid rgba(52, 211, 153, 0.25);
+                        color: var(--em-400);
+                        font-weight: 700;
+                      "
+                    >
+                      LIVE
+                    </div>
+                  </div>
+
+                  <!-- Upload zone mini -->
+                  <div class="mini-upload-zone">
+                    <div style="font-size: 1.4rem; margin-bottom: 6px">📸</div>
+                    <div
+                      style="
+                        font-size: 0.75rem;
+                        font-weight: 700;
+                        color: #fff;
+                        margin-bottom: 3px;
+                      "
+                    >
+                      Upload Foto Nota
+                    </div>
+                    <div style="font-size: 0.65rem; color: var(--text-muted)">
+                      JPG · PNG · WEBP
+                    </div>
+                  </div>
+
+                  <!-- Processing status -->
+                  <div
+                    style="
+                      background: rgba(167, 139, 250, 0.06);
+                      border: 1px solid rgba(167, 139, 250, 0.15);
+                      border-radius: 10px;
+                      padding: 10px 14px;
+                      margin-bottom: 12px;
+                    "
+                  >
+                    <div
+                      style="
+                        display: flex;
+                        align-items: center;
+                        gap: 7px;
+                        font-size: 0.7rem;
+                      "
+                    >
+                      <span
+                        style="
+                          width: 6px;
+                          height: 6px;
+                          border-radius: 50%;
+                          background: var(--vi-400);
+                          animation: blink 1.4s ease-in-out infinite;
+                          display: block;
+                        "
+                      ></span>
+                      <span style="color: var(--vi-400); font-weight: 700"
+                        >Gemini AI sedang menganalisa nota...</span
+                      >
+                    </div>
+                  </div>
+
+                  <!-- Result rows -->
+                  <div class="mini-result-row">
+                    <span
+                      style="color: var(--text-secondary); font-size: 0.68rem"
+                      >🧾 12 transaksi terbaca</span
+                    >
+                    <span
+                      style="
+                        color: var(--em-400);
+                        font-weight: 700;
+                        font-size: 0.68rem;
+                      "
+                      >✓ Akurat</span
+                    >
+                  </div>
+                  <div
+                    class="mini-result-row"
+                    style="
+                      background: rgba(167, 139, 250, 0.06);
+                      border-color: rgba(167, 139, 250, 0.15);
+                    "
+                  >
+                    <span
+                      style="color: var(--text-secondary); font-size: 0.68rem"
+                      >🔍 1 kesalahan hitung diperbaiki</span
+                    >
+                    <span
+                      style="
+                        color: var(--vi-400);
+                        font-weight: 700;
+                        font-size: 0.68rem;
+                      "
+                      >✓ Fixed</span
+                    >
+                  </div>
+
+                  <!-- Download button mini -->
+                  <div
+                    style="
+                      background: linear-gradient(
+                        135deg,
+                        var(--em-500),
+                        var(--em-600)
+                      );
+                      border-radius: 10px;
+                      padding: 10px 14px;
+                      text-align: center;
+                      margin-top: 10px;
+                      cursor: pointer;
+                    "
+                  >
+                    <span
+                      style="font-size: 0.75rem; font-weight: 700; color: #fff"
+                      >⬇ Download Excel Sekarang</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="cd-footer">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-md-4">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <div
+                class="nav-icon"
+                style="width: 32px; height: 32px; border-radius: 9px"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"
+                    stroke="#fff"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                  />
+                  <rect
+                    x="9"
+                    y="3"
+                    width="6"
+                    height="4"
+                    rx="1"
+                    stroke="#fff"
+                    stroke-width="2.2"
+                  />
+                  <path
+                    d="M9 12h6M9 16h4"
+                    stroke="#fff"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <div>
+                <div class="footer-wordmark">Catat<span>Digital</span></div>
+                <div style="font-size: 0.65rem; color: var(--text-muted)">
+                  AI Automation Agency
+                </div>
+              </div>
+            </div>
+            <p class="footer-copy" style="text-align: left">
+              Sistem otomasi pencatatan keuangan berbasis AI untuk bisnis
+              Indonesia.<br />
+              Powered by
+              <span style="color: var(--em-400)">Gemini 2.0 Flash</span>.
+            </p>
+          </div>
+
+          <div class="col-md-4 text-center">
+            <div
+              style="
+                font-size: 0.7rem;
+                color: var(--text-muted);
+                margin-bottom: 8px;
+                text-transform: uppercase;
+                letter-spacing: 0.08em;
+                font-weight: 700;
+              "
+            >
+              Navigasi
+            </div>
+            <div class="d-flex justify-content-center gap-4 flex-wrap">
+              <a href="#ringkasan" class="footer-link">Ringkasan</a>
+              <a href="#cakupan" class="footer-link">Cakupan</a>
+              <a href="#investasi" class="footer-link">Investasi</a>
+              <a href="#demo" class="footer-link">Demo</a>
+            </div>
+          </div>
+
+          <div class="col-md-4 text-md-end">
+            <div
+              style="
+                font-size: 0.7rem;
+                color: var(--text-muted);
+                margin-bottom: 10px;
+                text-transform: uppercase;
+                letter-spacing: 0.08em;
+                font-weight: 700;
+              "
+            >
+              Hubungi Kami
+            </div>
+            <!--
+            GANTI NOMOR WA DI BAWAH INI
+          -->
+            <a
+              href="https://wa.me/085691496242?text=Halo%2C%20saya%20tertarik%20dengan%20CatatDigital"
+              target="_blank"
+              rel="noopener"
+              style="
+                display: inline-flex;
+                align-items: center;
+                gap: 8px;
+                font-size: 0.82rem;
+                font-weight: 600;
+                color: var(--em-400);
+                padding: 8px 16px;
+                border-radius: 10px;
+                border: 1px solid rgba(52, 211, 153, 0.25);
+                background: rgba(52, 211, 153, 0.06);
+                transition: all 0.2s;
+              "
+              onmouseover="this.style.background = 'rgba(52,211,153,.12)'"
+              onmouseout="this.style.background = 'rgba(52,211,153,.06)'"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#25D366">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"
+                />
+                <path
+                  d="M11.5 0C5.149 0 0 5.149 0 11.5c0 2.027.529 3.929 1.456 5.574L0 23l6.104-1.427A11.45 11.45 0 0011.5 23C17.851 23 23 17.851 23 11.5S17.851 0 11.5 0zm0 21.05a9.525 9.525 0 01-4.865-1.336l-.35-.207-3.622.847.863-3.535-.228-.362A9.508 9.508 0 012 11.5C2 6.253 6.253 2 11.5 2S21 6.253 21 11.5 16.747 21.05 11.5 21.05z"
+                />
+              </svg>
+              Chat WhatsApp
+            </a>
+            <div
+              style="
+                font-size: 0.72rem;
+                color: var(--text-muted);
+                margin-top: 10px;
+              "
+            >
+              © 2025 CatatDigital Agency · All rights reserved
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/catat-digital.js"></script>
+  </body>
+</html>
